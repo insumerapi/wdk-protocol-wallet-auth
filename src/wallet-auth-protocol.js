@@ -122,10 +122,10 @@ export class IWalletAuthProtocol {
   }
 
   /**
-   * Return a multi-dimensional trust profile for a wallet: 155 base checks across
-   * 27 chains in 10 dimensions (stablecoins, governance, nfts, staking,
+   * Return a multi-dimensional trust profile for a wallet: 154 base checks across
+   * 26 chains in 10 dimensions (stablecoins, governance, nfts, staking,
    * institutional_stablecoins, tokenized_treasuries, stablecoin_deposits,
-   * wrapped_bitcoin, names, account), up to 176 across 29 chains in 14 with the
+   * wrapped_bitcoin, names, account), up to 175 across 28 chains in 14 with the
    * optional Solana, XRPL, Bitcoin and Tron addresses, which each add their own
    * dimension. Stellar and Sui addresses add no dimension; their rows sit inside
    * the base dimensions and carry evaluated: false until the address is supplied.
@@ -133,7 +133,7 @@ export class IWalletAuthProtocol {
    * contract code or an EIP-7702 delegation is present at the address on
    * Ethereum, Base, Arbitrum, Optimism and Polygon. Dimensions come back in a
    * fixed order: the base ten, then solana, xrpl, bitcoin, tron when switched on.
-   * trust.conditionSetVersion names the check list run (currently "2026-10-08").
+   * trust.conditionSetVersion names the check list run (currently "2026-12-28").
    * The profile is signed as a whole.
    *
    * @param {TrustOptions} [options]

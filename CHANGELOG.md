@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.4 (2026-12-28)
+
+- InsumerAPI has retired Scroll (534352), which becomes a private network on January 6, 2027. A condition that names it is refused with a 400. Counts move to 36 chains, 30 of them EVM, NFT ownership on 32, and a trust profile of 154 base checks across 26 chains, up to 175 across 28. Documentation and type comments only: no code changes.
+
 ## 0.3.3 (2026-11-14)
 
 - README: the policy example follows WDK's move of the transaction policy engine out of core. From `@tetherto/wdk` `1.0.0-beta.23` the engine is the opt-in package `@tetherto/wdk-policies`, so the example attaches `WdkPolicies` to the wallet and registers the policy through it. On `1.0.0-beta.16` to `1.0.0-beta.22`, `wdk.registerPolicy({...})` takes the same policy object. Documentation only: no code changes.
